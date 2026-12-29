@@ -1,0 +1,79 @@
+{
+ "style": "card",
+ "name": "HerDesire",
+ "page_id": "1563071010227986",
+ "slots": [
+  "00:22",
+  "00:52",
+  "01:52",
+  "02:52",
+  "03:22",
+  "04:52",
+  "05:22",
+  "05:52",
+  "06:52",
+  "18:22",
+  "18:52",
+  "19:52",
+  "20:52",
+  "21:52",
+  "22:52",
+  "23:52"
+ ],
+ "photo_slots": [
+  "00:52",
+  "03:22",
+  "05:52",
+  "18:22",
+  "20:52",
+  "23:52"
+ ],
+ "card": {
+  "name": "HerDesire",
+  "handle": "@herdesires",
+  "bg_gradient": [
+   [
+    250,
+    244,
+    238
+   ],
+   [
+    236,
+    222,
+    214
+   ]
+  ],
+  "name_color": [
+   45,
+   35,
+   35
+  ],
+  "handle_color": [
+   140,
+   120,
+   115
+  ],
+  "text_color": [
+   50,
+   40,
+   40
+  ],
+  "badge_color": [
+   176,
+   110,
+   130
+  ],
+  "avatar_color": [
+   176,
+   110,
+   130
+  ],
+  "badge": true,
+  "reel_seconds": 9,
+  "text_size": 56,
+  "balanced_wrap": true
+ },
+ "hook_captions": [],
+ "instagram": true,
+ "twin": "open"
+}
